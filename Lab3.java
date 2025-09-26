@@ -13,6 +13,7 @@ public class Lab3 {
         System.out.println("3. List contacts");
         System.out.println("4. Search contacts");
         System.out.println("5. Quit");
+		System.out.println("6. Delete all contacts");
         System.out.print("Enter option: ");
         int choice=myScan.nextInt();
 
@@ -88,7 +89,12 @@ public class Lab3 {
             System.out.print("Shutting off...");
             break;
         }
-
+		
+		if (choice==6){
+			System.out.print("Clearing all contacts");
+			myScan.nextLine();
+			phonebook.clear();
+		}
         }
 
     }
